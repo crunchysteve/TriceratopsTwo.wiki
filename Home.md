@@ -1,9 +1,40 @@
 ## **Introduction**
-Triceratops is a set of OpenSCAD plans for a "tadpole," recumbent, lean-steering tricycle. The plans are open source and free, and are very loosely reverse engineered from the principles of the AR-3, which is a patented design so, while these plans are open source, making this machine for commercial purposes probably breaches a slew of patent law - so, no commercialising this design, kids! Just don't. I couldn't afford a basic Trisled trike on my budget, and they're just a few hour's train ride down the tracks from me, let alone a US$6000+ machine, plus shipping, so I thought I'd figure out their geometry for a bit of fun. If we use these plans for that, that's learning. If we quietly make the odd one in our sheds, we weren't going to buy an AR-3, so they haven't lost any income. Just don't be loud and obnoxious about it. You did it for the knowledge and skill, not to cheat a genuine manufacturer. If you can afford a commercial trike, Trisled, Greenspeed, Kaze AR-3, go for it! Please, really go that option. Building your own requires quite a lot of skill and hardware. Buy a new beast, with a warranty, and really enjoy your riding. If you can't afford that, do it for knowledge, to develop your skills, to help out a local with a disability, charitable stuff or learning stuff, never for profit. OK, that said...
+Triceratops is a set of OpenSCAD plans for a "tadpole," recumbent, lean-steering tricycle. The plans are open source and free, and are very loosely reverse engineered from the principles of the AR-3, which is a patented design so, while these plans are open source, making this machine for commercial purposes probably breaches a slew of patent law - so, no commercialising this design, kids! Just don't. I couldn't afford a basic Trisled trike, at AU$4000, on my budget, and they're just a few hour's train ride down the tracks from me, let alone a US$4000+ machine, plus shipping, so I thought I'd figure out their geometry for a bit of fun. If we use these plans for that, that's learning. If we quietly make the odd one in our sheds, we weren't going to buy an AR-3, so they haven't lost any income. Just don't be loud and obnoxious about it. You did it for the knowledge and skill, not to cheat a genuine manufacturer. If you can afford a commercial trike, Trisled, Greenspeed, Kaze AR-3, go for it! Please, really go that option. Building your own requires quite a lot of skill and hardware. Buy a new beast, with a warranty, and really enjoy your riding. If you can't afford that, do it for knowledge, to develop your skills, to help out a local with a disability, charitable stuff or learning stuff, never for profit. OK, that said...
 
 For those who don't know, a tadpole trike has 2 wheels at the front and one at the rear. Sort of a wide head and a skinny tail, like a tadpole. A recumbent trike, or "sofa trike" as some like to call them, is an Ikea Poang chair on wheels. You ride it head up and feet first. The pedals are at the front. A lean steering trike rides more like a bicycle, you lean into a corner, rather than steer it like a car. Triceratops is all three of these in one. It works like this schematic animation...
 
+![Triceratops steering demonstration](https://github.com/crunchysteve/TriceratopsTwo/blob/main/images/LeanSteer.gif)
+
+## **Why This Kind of Ride?**
+
+Tadpole trikes have better cornering stability than delta trikes (like a kid's trike), because the weight distribution of placing your bum just behind the steering, with your legs out front, than almost anything on three wheels. There are also other advantages, such as lower wind resistance and improved cardiovascular efficiency over a conventional upright bike or trike. Being low to the ground, regardless of "sports car" steering or lean steering, recumbent trikes have much greater stability than nearly any other vehicle. The advantage of a lean steering trike over any other bike or trike is it feels like riding a bicycle, you can steer no hands, leaning it with body weight... if you can ride no hands, I still can't, after nearly 50 years on a bike. Hey, I'm useless at sports. Nerd cliche. Also, the other major advantage of a lean steering trike is no tyre scrub, which makes for better traction in corners and better tyre life. Because all three wheels lean, due to the horizontal kingpin and frame to steering arm tie rods, these things corner like they're on rails!
+
+I feel obliged to warn you that a recumbent trike of any kind is low to the ground, therefore hard to see in motor traffic. If you're too cool to ride with a big-assed safety flag on the back, stay on the bike trails. <-- the only disadvantage.
+
+## **Will This Trike Win Races?**
+
+No. This trike is my first attempt at reverse engineering a trigonometrically complex steering geometry and, unless you figure out a way to make it in a home workshop, out of ultra-lightweight carbon-fibre tubing, plain, dirty old structural steel, in 1.6mm wall thickness, is going to be heavy. The frame, wheels, steering gear, gears, chain, brakes and seat will probably be closer to 20kg than 15.
+
+## **What's The Catch?**
+
+Like I say at the top, you have to build this yourself. I'm not going to build it for you. Even if you live next door to me! That would be trampling on Kaze's patents. I plan to build one for me, and an electrified one for a disabled friend. If you can afford the real thing, buy it here at [kazebikes](https://kazebikes.com/product/ar3-recumbent-tricycle/). Please, buy theirs rather than build one, if you have the money. Nobody wins if they go out of business.
 
 ## **Build Plan**
 
-Some preliminary mapping out of what I need to get right before proceeding with the more general parts of the frameset, such as making the tilt brackets, building the cross member, etc. There are some precision cuts to be made in the main frame parts, including the ovoid cuts in the square sections to accommodate the steerer head shell.
+* Draw basic design - done.
+* Acquire steel tubing and parts - mostly done.
+* Cut tubing to appropriate dimensions and shapes - partially done.
+* Work up the courage to start practicing my welding. This TIG tool I bought from Bunnings terrifies me and I maintain my own 3D printers!
+* Weld tubing to form spine frame.
+* Weld tubing to form crossmember.
+* Assemble crossmember, handlebars and spine frame.
+* Assemble steering arm and tie-rod assembly.
+* Build and fit wheels.
+* build and fit seat.
+
+At this point, the beast will get "billy-kart" testing on the gentle, back street hills near my place. Old-shoe brakes. Just to check the geometries are working, get an idea of handling and how much lean gives how much steering.
+
+* Disassemble and paint.
+* Reassemble. (After the paint dries!)
+* Fit gears, brakes and "upholstery" (padded floor matting.)
+* Extensive testing and tuning of tie rod positions for best steering results.
