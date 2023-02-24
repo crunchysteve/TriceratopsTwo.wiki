@@ -16,5 +16,5 @@ The kingpins allow the leaning brackets, to which the wheels are mounted, to piv
 
 When you compare this geometry to the more conventional trike's ackerman pattern steering, lean steering never finds itself out of alignment at the cornering extremes and always maintains a more appropriate contact point for cornering, based on bicycle tyres often having more aggressive grip away from the centre line.
 
-This is a completed schematic of Traceratops, showing an impression of all the main parts.
+This is a completed schematic of Triceratops, showing an impression of all the main parts. Note that there aren't handlebars on the frame yet, nor points for mounting the tierods. Also not the front spar and "bottom bracket" (front bracket?) for adjusting pedal position to the rider before fitting the chain.
 ![Triceratops artist's impression](https://github.com/crunchysteve/TriceratopsTwo/blob/main/LeenSteerMaster.png)
