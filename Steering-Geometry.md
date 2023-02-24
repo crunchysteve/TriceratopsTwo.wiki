@@ -18,3 +18,6 @@ When you compare this geometry to the more conventional trike's ackerman pattern
 
 This is a completed schematic of Triceratops, showing an impression of all the main parts. Note that there aren't handlebars on the frame yet, nor points for mounting the tierods. Also not the front spar and "bottom bracket" (front bracket?) for adjusting pedal position to the rider before fitting the chain.
 ![Triceratops artist's impression](https://github.com/crunchysteve/TriceratopsTwo/blob/main/LeenSteerMaster.png)
+
+And, a static, schematic view of how lean steering works
+![Triceratops leaning aggressively](https://github.com/crunchysteve/TriceratopsTwo/raw/main/images/LeanSteerRight.png)
