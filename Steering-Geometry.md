@@ -21,3 +21,4 @@ This is a completed schematic of Triceratops, showing an impression of all the m
 
 And, a static, schematic view of how lean steering works
 ![Triceratops leaning aggressively](https://github.com/crunchysteve/TriceratopsTwo/raw/main/images/LeanSteerRight.png)
+![Front view of Triceratops leaning aggressively]](https://github.com/crunchysteve/TriceratopsTwo/raw/main/images/LeanSteerFront.png)
