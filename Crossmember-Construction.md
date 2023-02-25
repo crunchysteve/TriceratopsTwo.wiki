@@ -25,7 +25,7 @@ To salvage the steerer, I cut the fork legs off with a cutting disk on my angle 
 
 ![IMG_6035](https://user-images.githubusercontent.com/46626696/221335326-a2c0e6f8-e14f-41f6-b3c8-48a52022b182.JPG)
 
-I also 3D printed a brace to hold and clamp the steerer to the crossmember. You can get the OpenSCAD file here to tweek it to fit your steerer, if you're using a 1". If you're using a 1 & 1/8, here's the STL file.
+I also 3D printed a brace to hold and clamp the steerer to the crossmember. You can get the [OpenSCAD file here](https://raw.githubusercontent.com/crunchysteve/TriceratopsTwo/main/jigs/SteererBrace.scad) to tweak it to fit your steerer, if you're using a 1". If you're using a 1 & 1/8, [the STL file is here](https://github.com/crunchysteve/TriceratopsTwo/raw/main/jigs/TrikeBrace.stl).
 
 ![IMG_6124](https://user-images.githubusercontent.com/46626696/221335469-0fd2028e-821c-4523-93d8-f329d43d1112.JPG)
 
