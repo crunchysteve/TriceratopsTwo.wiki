@@ -6,6 +6,14 @@ The Crossmember is this trike's equivalent to a bicycle's fork. In fact, on mine
 
 As main frame leans into a corner, the inside end of the crossmember pivots towards the rear, causing the tierods to force the tilt brackets, and therefore the wheels, to tilt into the corner. By moving the mount point points of the tierod frame ends forwards or backwards along a slotted bracket causes a more aggressive lean if moved towards the rear, or gentler if moved forwards. Literally leaning the seat with your body weight pushes the frame towards the inside wheel, causing the tierod to push that wheel ove in the same direction, also tilting the outside wheel towards the turn.
 
+# **NOTES ON WELDING**
+
+This project requires welding and welding is dangerous. Aside from burns and potential for electric shock, you can severely damage your eyesight, even go blind, if you don't take the proper safety precautions. Always use the appropriate safety equipment for your welder, leather full length apron, leather gloves, face shield (MIG/TIG welding) or goggles (brazing or silver soldering) and always double and triple check everything before beginning each weld. Never take safety for granted! Be safe!
+
+Also, I am in NO WAY encouraging you to do this. If you build this trike, you do evry, single part of it at your own risk! You have been warned. Be careful out there! If you've never welded before, do a welding course, in person, not online, before you start!
+
+That is all.
+
 ## **Parts**
 
 As per the wisdom of the great [Atomic Zombie](https://www.atomiczombie.com/), designer of recumbents, bicycle choppers, lowriders, etc, this project will recycle old frame parts. The first of these is the steerer tube from an old mountain bike fork. The new materials needed are...
