@@ -40,9 +40,9 @@ Like I say at the top, you have to build this yourself. I'm not going to build i
 
 At this point, the beast will get "billy-kart" testing on the gentle, back street hills near my place. Old-shoe brakes. Just to check the geometries are working, get an idea of handling and how much lean gives how much steering.
 
-* Disassemble and paint.
+* Disassemble, weld on additional brackets and mounts, then paint.
 * Reassemble. (After the paint dries!)
-* Fit gears, brakes and "upholstery" (padded floor matting.)
+* Fit gears, brakes, seat and "upholstery" (made from play mats.)
 * Extensive testing and tuning of tie rod positions for best steering results.
 
 ## **Some Notes About Building a Trike Like This**
