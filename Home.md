@@ -44,3 +44,11 @@ At this point, the beast will get "billy-kart" testing on the gentle, back stree
 * Reassemble. (After the paint dries!)
 * Fit gears, brakes and "upholstery" (padded floor matting.)
 * Extensive testing and tuning of tie rod positions for best steering results.
+
+## **Some Notes About Building a Trike Like This**
+
+Firstly, you will need a large, flat work surface. It can be a concrete slab, a steel welding bench, a thick piece of plywood (that IS actually flat) or anything similar. Most of the construction is simple, even if the cutting is complex in places. The "Jigs" folder in the repo will have OpenSCAD and/or STL files of supports, templates and marking guides. Nearly all of the assembly can take place on a truly flat surface, provided you clamp parts down and accurately pack spaces between the job and work surface. If you can do woodwork accurately and have some basic welding skills, this project will not be beyond you. 
+
+When welding parts together, file or sand ALL surfaces in and around where the weld will take place. Clean these bare metal parts with methylates spirits (denatured alcohol in the US?) and let it dry before applying flux (if brazing) or welding (if using a TIG welder.)
+
+MEASURE TWICE AND CUT ONCE! It's the golden rule! Near enough is not good enough, especially for the steering parts. The slightest discrepancy between left side and right may result in an unridable machine to some degree, possibly even a dangerous one. Also, be sure of your welds! Be sure they've fused the welding pool and both parts of the join. If a weld fails, sharp edges and result and a sudden stop arising from a joint failure can seriously injure or kill in severe cases. If you haven't any welding experience, do a course and practice on scrap until you're confident you can do the job. "Take your time and you'll be fine," as the lead singer of [Little Bo Bitch](https://www.youtube.com/watch?v=J4L5zV987XU&ab_channel=9jpt) once sang.
