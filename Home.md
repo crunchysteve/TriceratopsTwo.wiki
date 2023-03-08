@@ -21,6 +21,8 @@ I feel obliged to warn you that a recumbent trike of any kind is low to the grou
 
 No. This trike is my first attempt at reverse engineering a trigonometrically complex steering geometry and, unless you figure out a way to make it in a home workshop, out of ultra-lightweight carbon-fibre tubing, plain, dirty old structural steel, in 1.6mm wall thickness, is going to be heavy. The frame, wheels, steering gear, gears, chain, brakes and seat will probably be closer to 20kg than 15.
 
+Author's Aside: Was thinking about CF tubing as I was proofing this page the other day, and... Well, using 2 and 3mm walled tubing in various diameters _and_ an Ender 3 3D printer (or better, but the E3 could do it), one could print lugs in PETG-CF that would mate tubes, thrust bearings, tilt brackets in 6001 or better (5m walls again) and you might be able to shave s few kilos off this beast. I doubt that'd give you a 10 year or 20 year trike, but it might win a race. If you're a gun builder and a gun rider. Or your CF may bust. But give it a go if you've got the money and the urge.
+
 ## **What's The Catch?**
 
 Like I say at the top, you have to build this yourself. I'm not going to build it for you. Even if you live next door to me! That would be trampling on Kaze's patents. I plan to build one for me, and an electrified one for a disabled friend. If you can afford the real thing, buy it here at [kazebikes](https://kazebikes.com/product/ar3-recumbent-tricycle/). Please, buy theirs rather than build one, if you have the money. Nobody wins if they go out of business.
