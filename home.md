@@ -5,8 +5,13 @@ cover page will be here
 &copy;2022 Crunchysteve 
 filthynoisesmusic@gmail.com
 
-All OpenScad files are open source and free, however, 
-the designs represented by the source may be subject 
+------------
+
+All images, texts, OpenSCAD or other files stored 
+here, or published anywhere else, are open source 
+and free, however...
+
+The designs represented by any files may be subject 
 to patent limitations held by others, although they 
 are not directly derived from said patents, nor from
 any actual intellectual properties containing actual
@@ -18,8 +23,13 @@ no representations that the designs represented here
 actually work. All cycling, especially on home built
 cycles, has inherent risks. If you choose to build
 anything from or inspired by these files, pages or 
-images, you release and hold harmless Crunchysteve
-or any others associated with this work.
+images, you release and hold harmless Crunchysteve,
+or any others associated with this work, to be 
+held free of any liability for damages arising
+from risks taken by your choice and no such 
+correspondence will be entered into.
+
+-------------
 
 ## **0.1 Contents**
 
