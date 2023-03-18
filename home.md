@@ -6,6 +6,7 @@ cover page will be here
 filthynoisesmusic@gmail.com
 
 ------------
+**_PLEASE NOTE_**
 
 All images, texts, OpenSCAD or other files stored 
 here, or published anywhere else, are open source 
