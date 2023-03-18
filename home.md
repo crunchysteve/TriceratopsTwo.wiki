@@ -21,7 +21,7 @@ anything from or inspired by these files, pages or
 images, you release and hold harmless Crunchysteve
 or any others associated with this work.
 
-## **Contents**
+## **0.1 Contents**
 
 weBook contents here
 
