@@ -4,7 +4,7 @@
 
 ### From design concepts, through materials selection, to completed construction, learn what's involved in designing and building a high performance, lean-steered, recumbent, pedal tricycle.
 
-## Crunchysteve
+## By Crunchysteve
 
 
 
