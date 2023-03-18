@@ -2,7 +2,7 @@ cover page will be here
 
 ## **0.0 Publishing Details & Rights**
 
-&copy;2022 Crunchysteve 
+&copy;2022 Crunchysteve ("The Author")
 filthynoisesmusic@gmail.com
 
 ------------
@@ -10,7 +10,8 @@ filthynoisesmusic@gmail.com
 
 All images, texts, OpenSCAD or other files stored 
 here, or published anywhere else, are open source 
-and free, however...
+and free, provided full credit is given The Author, 
+however...
 
 The designs represented by any files may be subject 
 to patent limitations held by others, although they 
