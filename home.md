@@ -20,7 +20,7 @@ are not directly derived from said patents, nor from
 any actual intellectual properties containing actual
 dimensions, geometry descriptions, etc. You may use
 the CAD software files freely (with credit to 
-Crunchysteve but you may not impinge on the patents 
+Crunchysteve) but you may not impinge on the patents 
 of other related rights holders. Crunchysteve makes
 no representations that the designs represented here
 actually work. All cycling, especially on home built
