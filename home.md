@@ -36,8 +36,7 @@ correspondence will be entered into.
 
 ## **0.1 Contents**
 
-> [0.2 Introduction](https://github.com/crunchysteve/TriceratopsTwo/wiki/0.2-Introduction)
-
-> [1.0 Steering Geometry](https://github.com/crunchysteve/TriceratopsTwo/wiki/1.-Steering-Geometry)
-> ...
+0.2 [Introduction](https://github.com/crunchysteve/TriceratopsTwo/wiki/0.2-Introduction)
+1.0 [Steering Geometry](https://github.com/crunchysteve/TriceratopsTwo/wiki/1.-Steering-Geometry)
+x.x ...
 
