@@ -1,4 +1,18 @@
-cover page will be here
+![Cover Image - Triceratops Two: Build Your Own Lean Steered Tricycle](https://github.com/crunchysteve/TriceratopsTwo/blob/main/images/mainFrame.png)
+
+# **Triceratops Two: Build Your Own Lean Steered Tricycle**
+
+### From design concepts, through materials selection, to completed construction, learn what's involved in designing and building a high performance, lean-steered, recumbent, pedal tricycle.
+
+## Crunchysteve
+
+
+
+
+
+
+
+-------------------------
 
 ## **0.0 Publishing Details & Rights**
 
