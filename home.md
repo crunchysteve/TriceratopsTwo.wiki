@@ -3,6 +3,7 @@ cover page will be here
 ## **0.0 Publishing Details & Rights**
 
 &copy;2022 Crunchysteve ("The Author")
+
 filthynoisesmusic@gmail.com
 
 ------------
